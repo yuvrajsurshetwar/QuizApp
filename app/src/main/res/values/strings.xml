@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">QuizApplication</string>
+
+    <!-- Buttons -->
+    <string name="next_button">Next</string>
+
+    <!-- Questions & Options -->
+    <string name="q1">What is the capital of India?</string>
+    <string name="q1_op1">Mumbai</string>
+    <string name="q1_op2">Delhi</string>
+    <string name="q1_op3">Kolkata</string>
+    <string name="q1_op4">Chennai</string>
+
+    <string name="q2">Which planet is known as the Red Planet?</string>
+    <string name="q2_op1">Earth</string>
+    <string name="q2_op2">Mars</string>
+    <string name="q2_op3">Venus</string>
+    <string name="q2_op4">Jupiter</string>
+
+    <string name="q3">Who invented the telephone?</string>
+    <string name="q3_op1">Newton</string>
+    <string name="q3_op2">Edison</string>
+    <string name="q3_op3">Alexander Graham Bell</string>
+    <string name="q3_op4">Albert Einstein</string>
+
+    <string name="q4">Which gas do plants absorb from the atmosphere?</string>
+    <string name="q4_op1">Oxygen</string>
+    <string name="q4_op2">Nitrogen</string>
+    <string name="q4_op3">Carbon Dioxide</string>
+    <string name="q4_op4">Hydrogen</string>
+
+    <string name="q5">What is the largest mammal?</string>
+    <string name="q5_op1">Elephant</string>
+    <string name="q5_op2">Blue Whale</string>
+    <string name="q5_op3">Giraffe</string>
+    <string name="q5_op4">Hippopotamus</string>
+
+    <string name="q6">Who wrote the National Anthem of India?</string>
+    <string name="q6_op1">Bankim Chandra Chatterjee</string>
+    <string name="q6_op2">Rabindranath Tagore</string>
+    <string name="q6_op3">Sarojini Naidu</string>
+    <string name="q6_op4">Jawaharlal Nehru</string>
+
+    <string name="q7">Which is the longest river in the world?</string>
+    <string name="q7_op1">Amazon</string>
+    <string name="q7_op2">Nile</string>
+    <string name="q7_op3">Ganga</string>
+    <string name="q7_op4">Yangtze</string>
+
+    <string name="q8">Which is the smallest prime number?</string>
+    <string name="q8_op1">0</string>
+    <string name="q8_op2">1</string>
+    <string name="q8_op3">2</string>
+    <string name="q8_op4">3</string>
+
+    <string name="q9">What is the boiling point of water?</string>
+    <string name="q9_op1">90°C</string>
+    <string name="q9_op2">80°C</string>
+    <string name="q9_op3">100°C</string>
+    <string name="q9_op4">120°C</string>
+
+    <string name="q10">Who is known as the Father of Computers?</string>
+    <string name="q10_op1">Charles Babbage</string>
+    <string name="q10_op2">Alan Turing</string>
+    <string name="q10_op3">Bill Gates</string>
+    <string name="q10_op4">John von Neumann</string>
+
+    <string name="q11">Which country hosted the 2021 Olympics?</string>
+    <string name="q11_op1">China</string>
+    <string name="q11_op2">India</string>
+    <string name="q11_op3">Japan</string>
+    <string name="q11_op4">Brazil</string>
+
+    <string name="q12">Which country is known as the Land of Rising Sun?</string>
+    <string name="q12_op1">Korea</string>
+    <string name="q12_op2">China</string>
+    <string name="q12_op3">Japan</string>
+    <string name="q12_op4">Thailand</string>
+
+    <string name="q13">Which element has the chemical symbol </string>
+    <string name="q13_op1">Gold</string>
+    <string name="q13_op2">Oxygen</string>
+    <string name="q13_op3">Osmium</string>
+    <string name="q13_op4">Oxide</string>
+
+    <string name="q14">What is the national currency of the USA?</string>
+    <string name="q14_op1">Euro</string>
+    <string name="q14_op2">Dollar</string>
+    <string name="q14_op3">Pound</string>
+    <string name="q14_op4">Yen</string>
+
+</resources>
